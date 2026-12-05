@@ -688,6 +688,7 @@
     <div class="hero-card"><span class="icon">📝</span> Paste Notes</div>
     <div class="hero-card"><span class="icon">📄</span> Upload Files</div>
     <div class="hero-card"><span class="icon">✉️</span> Generate Emails</div>
+    <div class="hero-card"><span class="icon">🎯</span> Meeting Types</div>
     <div class="hero-card"><span class="icon">🗺️</span> Journeys</div>
   </div>
 </div>
@@ -699,6 +700,7 @@
   <nav class="sidebar">
     <div class="sidebar-title">Contents</div>
     <a class="nav-item" href="#getting-started"><span class="nav-icon">✨</span> Getting Started</a>
+    <a class="nav-item" href="#meeting-type"><span class="nav-icon">🎯</span> Meeting Type &amp; Role</a>
     <a class="nav-item" href="#recording"><span class="nav-icon">🎙️</span> Recording a Meeting</a>
     <a class="nav-item" href="#uploading"><span class="nav-icon">📂</span> Uploading Files</a>
     <a class="nav-item" href="#ai-analysis"><span class="nav-icon">🧠</span> AI Analysis</a>
@@ -722,67 +724,80 @@
         <div class="section-icon">✨</div>
         <div>
           <h2>Getting Started</h2>
-          <p>Three simple steps to your first email</p>
+          <p>The eight steps, in the order you will actually do them</p>
         </div>
       </div>
       <div class="section-body">
+        <p style="color:var(--text-mid); margin-bottom:20px;">You can stop after step 4 if all you want is the analysis, or after step 7 if all you want is the email. Nothing is stored unless you ask for it in step 8.</p>
 
-        <div class="step">
-          <div class="step-num">1</div>
-          <div class="step-content">
-            <h3>Add your notes</h3>
-            <p>Choose how you want to get your content into NoteToMail:</p>
-            <div class="options">
-              <div class="option"><span class="opt-icon">📝</span><div><strong>Paste notes</strong>Type or paste any notes directly into the text box</div></div>
-              <div class="option"><span class="opt-icon">🎙️</span><div><strong>Record a meeting</strong>Use the built-in voice recorder — no extra software needed</div></div>
-              <div class="option"><span class="opt-icon">📄</span><div><strong>Upload a file</strong>Upload an audio, video or text file for automatic transcription</div></div>
-            </div>
-          </div>
+        <div class="step"><div class="step-num">1</div><div class="step-content"><h3>Choose the meeting type</h3><p>Set <strong>Meeting type</strong> before you start and the conversation is analysed as a specialist in that area would read it. A short panel says what that analysis will examine; <strong>Confirm</strong> only records your choice &mdash; it starts no recording and uses no AI allowance. Leave it on <strong>Skip category</strong> and the transcript is classified for you when you analyse. Your own choice always wins.</p></div></div>
+
+        <div class="step"><div class="step-num">2</div><div class="step-content"><h3>Say whose side you were on</h3><p>Set <strong>Your role</strong> to change which questions the analysis asks of the meeting &mdash; what you were told, what you committed to, what you still need. It does not change the facts, and it is never used to work out which speaker is you.</p></div></div>
+
+        <div class="step"><div class="step-num">3</div><div class="step-content"><h3>Record, upload or paste</h3><p>Record in the browser, upload an audio, video or text file, or type and paste your notes. Recordings and uploads can each be up to 120 minutes on every plan &mdash; you are warned as you approach the limit, and recording stops cleanly at it, keeping what was captured.</p></div></div>
+
+        <div class="step"><div class="step-num">4</div><div class="step-content"><h3>Generate and review the analysis</h3><p>Turn on <strong>AI Mode</strong> and the content is analysed for takeaways, decisions, action items and risks. <strong>Manual Mode</strong> uses your notes exactly as written, with no AI analysis. Read what comes back before you rely on it: where something was not discussed, the analysis says so rather than filling the gap.</p></div></div>
+
+        <div class="step"><div class="step-num">5</div><div class="step-content"><h3>Review interview coaching, where relevant</h3><p>On an <strong>Interview</strong>, the analysis separates strong answers, weak or incomplete answers and knowledge gaps, and adds coaching hints. The coaching points at what to work on and suggests how an answer could have been stronger &mdash; it is there to show you where to look, not to teach the subject. Nothing in it is a hiring decision or a prediction of one.</p></div></div>
+
+        <div class="step"><div class="step-num">6</div><div class="step-content"><h3>Ask questions about the meeting</h3><p><strong>Ask My Notes</strong> answers questions about the notes or transcript you are working on &mdash; nothing has to be saved first. On a saved meeting, the <strong>Ask</strong> box answers from that meeting, and your questions and answers are kept with it.</p></div></div>
+
+        <div class="step"><div class="step-num">7</div><div class="step-content"><h3>Generate and edit the email</h3><p>Click <strong>Generate Email</strong> to draft the follow-up from the analysis. Edit the subject and body, then copy it, download it, or open it in Gmail, Outlook or Yahoo. Nothing is sent on your behalf.</p></div></div>
+
+        <div class="step"><div class="step-num">8</div><div class="step-content"><h3>Save, find and export</h3><p>To keep a meeting, first turn on <strong>meeting storage</strong> in your Dashboard &mdash; it is off by default &mdash; then click <strong>Save meeting</strong>. <strong>Save Session as PDF</strong>, above your notes, exports what you are working on; <strong>Save as PDF</strong> does the same for a saved meeting. Either export includes the notes or transcript, the analysis, the questions you asked and the generated email.</p></div></div>
+
+        <div class="warn"><span>⚠️</span><span><strong>You do not need storage switched on to transcribe, analyse or generate an email.</strong> Storage only decides whether a meeting is kept afterwards &mdash; until you save one, your notes stay in your browser for the session and are never written to our database.</span></div>
+
+        <div class="tip"><span class="tip-icon">💡</span><span>Everything NoteToMail produces is AI-generated advice for you to review, not a verified judgement and not an automated decision. Read it before you send it.</span></div>
+      </div>
+    </section>
+
+    <!-- MEETING TYPE & ROLE -->
+    <section class="section" id="meeting-type">
+      <div class="section-header">
+        <div class="section-icon">🎯</div>
+        <div>
+          <h2>Meeting Type &amp; Role</h2>
+          <p>Two settings that decide how the conversation is read</p>
         </div>
+      </div>
+      <div class="section-body">
+        <h3 style="font-size:15px; margin-bottom:10px; color:var(--text-dark);">Meeting type &mdash; which expert analyses it</h3>
+        <p style="color:var(--text-mid); margin-bottom:14px;">Choose one to analyse the meeting as an expert in that area would. Skip it and NoteToMail works it out from the transcript. There are eleven to choose from:</p>
+        <div class="file-types">
+          <span class="file-tag">Sales call</span>
+          <span class="file-tag">Client meeting</span>
+          <span class="file-tag">Internal / team</span>
+          <span class="file-tag">Interview</span>
+          <span class="file-tag">Project / delivery</span>
+          <span class="file-tag">Intro / overview</span>
+          <span class="file-tag">Discovery / requirements</span>
+          <span class="file-tag">Technical discussion</span>
+          <span class="file-tag">Lecture / class</span>
+          <span class="file-tag">Talk / event</span>
+          <span class="file-tag">General / other</span>
+        </div>
+        <div class="options" style="margin-top:16px;">
+          <div class="option"><span class="opt-icon">✅</span><div><strong>Confirm records your choice</strong>It starts no recording and uses no AI allowance.</div></div>
+          <div class="option"><span class="opt-icon">⏭️</span><div><strong>Skip category</strong>The transcript is classified for you when you analyse.</div></div>
+          <div class="option"><span class="opt-icon">🏆</span><div><strong>Your choice wins</strong>The classifier still runs, but its answer becomes a note rather than a decision.</div></div>
+        </div>
+
+        <div class="tip"><span class="tip-icon">💡</span><span><strong>Meeting type and Category are one field shown in two places.</strong> Before the meeting it is called Meeting type, where it decides which expert analyses the conversation. Next to Meeting title it is called Category, where you can still correct it. Changing either one changes both &mdash; and it is also how the meeting is filed in your All Meetings list.</span></div>
 
         <div class="divider"></div>
 
-        <div class="step">
-          <div class="step-num">2</div>
-          <div class="step-content">
-            <h3>Choose your mode</h3>
-            <div class="mode-cards">
-              <div class="mode-card manual">
-                <h4>📝 Manual Mode</h4>
-                <ul>
-                  <li>Uses your notes exactly as written</li>
-                  <li>No AI analysis applied</li>
-                  <li>Best for short, structured notes</li>
-                </ul>
-              </div>
-              <div class="mode-card ai">
-                <h4>🤖 AI Mode</h4>
-                <ul>
-                  <li>Automatically analyses your notes</li>
-                  <li>Extracts key points & actions</li>
-                  <li>Identifies decisions & risks</li>
-                  <li>Best for longer or messy notes</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
+        <h3 style="font-size:15px; margin-bottom:10px; color:var(--text-dark);">Your role &mdash; whose side the insights serve</h3>
+        <p style="color:var(--text-mid); margin-bottom:14px;">Your role changes which questions the analysis asks of the meeting: what you were told, what you committed to, what you still need. It does not change the facts, and it is not used to work out which speaker is you &mdash; nothing in NoteToMail tries to identify you in a transcript.</p>
+        <div class="tip"><span class="tip-icon">💡</span><span>Choosing your side of a conversation is available on every plan, within your usual allowance.</span></div>
 
         <div class="divider"></div>
 
-        <div class="step">
-          <div class="step-num">3</div>
-          <div class="step-content">
-            <h3>Click Generate Email</h3>
-            <p>Your ready-to-send email will appear. You can then:</p>
-            <div class="options">
-              <div class="option"><span class="opt-icon">📋</span><div>Copy to clipboard</div></div>
-              <div class="option"><span class="opt-icon">⬇️</span><div>Download as a file</div></div>
-              <div class="option"><span class="opt-icon">📧</span><div>Open directly in Gmail, Outlook or Yahoo</div></div>
-            </div>
-          </div>
+        <h3 style="font-size:15px; margin-bottom:10px; color:var(--text-dark);">Organising saved meetings</h3>
+        <div class="options">
+          <div class="option"><span class="opt-icon">🏢</span><div><strong>Client / Company and Engagement</strong>Set these to gather every meeting belonging to one customer, whatever their types.</div></div>
+          <div class="option"><span class="opt-icon">🗺️</span><div><strong>Journey</strong>How several related saved meetings are read together. See <a href="#journeys" style="color:var(--accent,#1a6b4a)">Journeys</a>.</div></div>
         </div>
-
       </div>
     </section>
 

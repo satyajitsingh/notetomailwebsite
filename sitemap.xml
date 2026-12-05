@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://notetomail.com/</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -10,7 +10,7 @@
   <!-- Product / meeting intelligence -->
   <url>
     <loc>https://notetomail.com/meeting-intelligence</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -39,6 +39,22 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Enterprise -->
+  <url>
+    <loc>https://notetomail.com/enterprise</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Product updates -->
+  <url>
+    <loc>https://notetomail.com/whats-new</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- Use cases -->
   <url>
     <loc>https://notetomail.com/sales-meeting-intelligence</loc>
@@ -48,7 +64,7 @@
   </url>
   <url>
     <loc>https://notetomail.com/interview-meeting-analysis</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -56,13 +72,13 @@
   <!-- Support & company -->
   <url>
     <loc>https://notetomail.com/support.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://notetomail.com/help-guide.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
