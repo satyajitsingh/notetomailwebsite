@@ -655,6 +655,10 @@ footer {
   background: var(--accent-lt); border-radius: 100px; padding: 4px 12px;
 }
 .tier h3 { font-size: 19px; margin: 10px 0 14px; }
+/* The tier cards keep a white background wherever they sit, so inside a dark
+   band they must opt out of that band's white heading colour — otherwise the
+   heading is white on white and simply disappears. */
+.band-dark .tier h3 { color: var(--ink); }
 .tier ul { list-style: none; }
 .tier li {
   position: relative; padding-left: 26px; margin-bottom: 9px;

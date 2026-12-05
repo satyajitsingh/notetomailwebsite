@@ -100,6 +100,12 @@ def main():
             prev = h
 
         # Unrendered template placeholders must never reach production.
+        # A page assembled from another page's shell can inherit its
+        # breadcrumb. Two "Home / ..." trails stacked is always a build error.
+        if s.count('aria-label="Breadcrumb"') > 1:
+            probs.append("%d breadcrumb trails (expected at most 1)"
+                         % s.count('aria-label="Breadcrumb"'))
+
         for pat, why in ((r"%s", "unrendered %s placeholder"),
                          (r"\{\{[^}]+\}\}", "unrendered {{ }} placeholder"),
                          (r"\blorem ipsum\b", "lorem ipsum"),
@@ -234,6 +240,7 @@ def main():
     print("=" * 74)
     home = io.open("index.html", encoding="utf-8").read()
     journey = io.open("journey-intelligence/index.html", encoding="utf-8").read()
+    interview = io.open("interview-meeting-analysis/index.html", encoding="utf-8").read()
     ent = []
     # Free functionality must not be labelled Pro-only.
     if re.search(r"Meeting History\s*<span class=\"pro-badge\">", home):
@@ -260,6 +267,15 @@ def main():
          "journey page: effectiveness evidence needs Pro"),
         # Free caps are enforced at create time only.
         ("applied when you create something new", journey, "journey page: create-time limits"),
+        # Dec 2026 release. Verified against ntmapp origin/main:
+        #   Meetingcategories.ts -> exactly 11 categories
+        #   participantRoles.ts / perspective route -> role selection, not flag-gated
+        #   features.ts DEFAULTS -> interview.roleAware.v1 = false (SHIPPED OFF)
+        ("eleven", home, "homepage: eleven meeting types"),
+        ("Your role", home, "homepage: role selection"),
+        # Coaching must be scoped as hints, never as training.
+        ("teach the subject", interview, "interview: coaching is not a course"),
+        ("Still in development", interview, "interview: role-aware not advertised as available"),
     ):
         if frag not in where:
             ent.append("missing entitlement copy: %s" % label)
@@ -291,6 +307,13 @@ def main():
         # "never stored" claim contradicts the product and the policy's own
         # saved-meetings section.
         (r"never stored after processing|notes are never stored", "blanket never-stored claim"),
+        # interview.roleAware.v1 ships false. Advertising a role-requirements
+        # assessment as available would describe a disabled feature.
+        (r"assess(?:ed|ment|es)?[^.]{0,60}against the requirements of a specific role(?![^.]{0,80}(?:not\s+part\s+of|still\s+in\s+development))",
+         "advertises disabled role-aware assessment"),
+        (r"role-aware (?:interview )?(?:assessment|intelligence) is available", "advertises disabled role-aware feature"),
+        # Coaching is hints, not instruction.
+        (r"coaching (?:course|programme|program|training course)", "coaching described as a course"),
         # 13.99 x 12 = 167.88 against 139 is 17%, not 20%. The app derives this
         # (ANNUAL_SAVING_PERCENT) after shipping the same defect on its own card.
         (r"Save 20%", "wrong annual saving (17%, not 20%)"),
