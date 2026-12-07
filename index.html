@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="jN5_sM2YT8TlNI9cLQJbFQOp0LBzG-FJ69l03ibrVQM">
-  <title>NoteToMail | AI Meeting Intelligence &amp; Journey Intelligence</title>
-  <meta name="description" content="AI meeting intelligence: capture and analyse meetings, bring related ones into a Journey, track confirmed outcomes and turn insights into professional follow-ups.">
-  <meta name="keywords" content="AI meeting intelligence, meeting intelligence platform, AI meeting analysis, meeting journey, journey intelligence, meeting comparison, semantic meeting search, ask questions about meetings, conversation intelligence, AI meeting notes, follow-up email generator">
+  <title>AI Meeting Notes, Summaries &amp; Follow-Up Emails | NoteToMail</title>
+  <meta name="description" content="Record or upload a meeting and get AI meeting notes, a summary, the decisions and actions, plus a follow-up email to edit. Compare meetings to see what changed.">
+  <meta name="keywords" content="AI meeting notes, AI meeting tool, AI meeting tools, meeting tools, meeting intelligence software, AI meeting intelligence, meeting intelligence platform, AI meeting analysis, meeting journey, journey intelligence, meeting comparison, semantic meeting search, ask questions about meetings, conversation intelligence, AI meeting notes, follow-up email generator">
   <link rel="canonical" href="https://notetomail.com/">
 
   <!---linkedln-->
@@ -29,8 +29,8 @@
   </noscript>
 
   <!-- Open Graph -->
-  <meta property="og:title" content="NoteToMail | AI Meeting Intelligence &amp; Journey Intelligence">
-  <meta property="og:description" content="AI meeting intelligence: capture and analyse meetings, bring related ones into a Journey, track confirmed outcomes and turn insights into professional follow-ups.">
+  <meta property="og:title" content="AI Meeting Notes, Summaries &amp; Follow-Up Emails | NoteToMail">
+  <meta property="og:description" content="Record or upload a meeting and get AI meeting notes, a summary, the decisions and actions, plus a follow-up email to edit. Compare meetings to see what changed.">
   <meta property="og:url" content="https://notetomail.com/">
   <meta property="og:site_name" content="NoteToMail">
   <meta property="og:type" content="website">
@@ -40,8 +40,8 @@
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="NoteToMail | AI Meeting Intelligence &amp; Journey Intelligence">
-  <meta name="twitter:description" content="AI meeting intelligence: capture and analyse meetings, bring related ones into a Journey, track confirmed outcomes and turn insights into professional follow-ups.">
+  <meta name="twitter:title" content="AI Meeting Notes, Summaries &amp; Follow-Up Emails | NoteToMail">
+  <meta name="twitter:description" content="Record or upload a meeting and get AI meeting notes, a summary, the decisions and actions, plus a follow-up email to edit. Compare meetings to see what changed.">
   <meta name="twitter:image" content="https://notetomail.com/og-image.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -72,7 +72,7 @@
         "name": "NoteToMail",
         "url": "https://notetomail.com",
         "inLanguage": "en-GB",
-        "description": "AI meeting intelligence for understanding individual meetings and the journey across them.",
+        "description": "AI meeting notes, summaries, decisions, action items and follow-up emails, with comparison across related meetings.",
         "publisher": { "@id": "https://notetomail.com/#organization" }
       },
       {
@@ -133,10 +133,13 @@
     }
     .hero h1 {
       font-family: 'Instrument Serif', serif;
-      font-size: clamp(38px, 5vw, 58px);
+      font-size: clamp(33px, 4.4vw, 54px);
       color: var(--ink); margin-bottom: 20px;
     }
     .hero h1 em { font-style: italic; color: var(--accent); }
+    /* Keep the hyphenated word whole: at ~320px the browser otherwise
+       breaks it as "follow-" / "up emails." mid-word. */
+    .hero h1 .nb { white-space: nowrap; }
     .hero-sub {
       font-size: 18px; color: var(--ink-soft);
       line-height: 1.7; margin-bottom: 14px; font-weight: 300;
@@ -448,16 +451,18 @@
       <div>
         <div class="hero-badge fade-up">AI Meeting Intelligence</div>
         <h1 class="fade-up fade-up-d1">
-          Turn meetings into <em>intelligence.</em>
+          AI meeting notes, summaries and <em><span class="nb">follow-up</span> emails.</em>
         </h1>
         <p class="hero-sub fade-up fade-up-d2">
-          NoteToMail captures and analyses your conversations, uncovers the decisions, actions and risks,
-          lets you search and question your meeting history, compare related meetings and understand how
-          conversations develop over time.
+          Record a meeting in your browser, upload a recording or paste your own notes. NoteToMail writes the
+          summary, pulls out the decisions, action items and risks, and drafts the follow-up email for you to
+          check and send &mdash; that is what we mean by
+          <a href="/meeting-intelligence" class="link-inline">AI meeting intelligence</a>.
         </p>
         <p class="hero-sub-alt fade-up fade-up-d2">
-          <strong>Then follow through.</strong> Turn what was agreed into a professional follow-up in seconds, track
-          which outcomes were actually confirmed, and see how you're progressing across a Journey of related meetings.
+          <strong>Then look across meetings.</strong> Bring related conversations into a
+          <a href="/journey-intelligence" class="link-inline">Journey</a> and compare them to see what changed,
+          what was confirmed and what is still open &mdash; so you walk into the next one knowing where things stand.
         </p>
         <div class="hero-actions fade-up fade-up-d3">
           <a href="https://app.notetomail.com/signup" class="btn-primary btn-primary-lg">Start for free &rarr;</a>

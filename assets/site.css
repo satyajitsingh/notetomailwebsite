@@ -288,6 +288,12 @@ h1, h2, h3 { line-height: 1.2; letter-spacing: -0.02em; }
 .prose p { color: var(--ink-soft); line-height: 1.8; margin-bottom: 18px; }
 .prose p.big { font-size: 18px; font-weight: 300; }
 .prose a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Inline link inside body copy that is not wrapped in .prose (hero ledes,
+   section sub-copy). Same treatment as .prose a so prose links look the same
+   wherever they sit; without it an unclassed <a> falls back to browser blue. */
+.link-inline { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.link-inline:hover { color: var(--accent-mid); }
 .prose a:hover { color: var(--accent-mid); }
 .prose ul { margin: 0 0 18px 0; padding-left: 0; list-style: none; }
 .prose ul li {

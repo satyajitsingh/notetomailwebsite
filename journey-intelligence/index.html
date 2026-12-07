@@ -285,10 +285,11 @@
   <div class="container">
     <div class="fade-up">
       <span class="section-label">Illustrative example</span>
-      <h2 class="section-title">What a journey looks like</h2>
+      <h2 class="section-title">Three meetings with one client</h2>
       <p class="section-sub">
-        A typical client opportunity, told across four steps. This is an illustration of the shape of a journey &mdash;
-        not a claim about the exact wording NoteToMail will generate from your own meetings.
+        A requirement is raised, the scope changes, and a decision is confirmed while one action stays open.
+        The names, dates and wording below are <strong>invented for illustration</strong> &mdash; they show the
+        shape of a Journey, not the exact output NoteToMail will produce from your own meetings.
       </p>
     </div>
 
@@ -296,47 +297,88 @@
       <div class="journey-step">
         <div class="journey-rail"><div class="journey-dot">1</div></div>
         <div class="journey-body">
-          <div class="journey-meta">Meeting 1</div>
-          <h3>Discovery</h3>
+          <div class="journey-meta">Meeting 1 &middot; Discovery</div>
+          <h3>A requirement is raised</h3>
           <ul>
-            <li>Customer requirements identified</li>
-            <li>Integration concern raised</li>
+            <li>The client needs the reporting module live before their financial year end</li>
+            <li>Emma raises single sign-on as a requirement for the finance team</li>
+            <li>Action: send indicative timings for both</li>
           </ul>
         </div>
       </div>
       <div class="journey-step">
         <div class="journey-rail"><div class="journey-dot">2</div></div>
         <div class="journey-body">
-          <div class="journey-meta">Meeting 2</div>
-          <h3>Technical discussion</h3>
+          <div class="journey-meta">Meeting 2 &middot; Technical review</div>
+          <h3>The scope changes</h3>
           <ul>
-            <li>Integration approach discussed</li>
-            <li>New delivery risk identified</li>
+            <li>Single sign-on moves to a later phase &mdash; it is not needed for go-live</li>
+            <li>A new requirement appears instead: data residency has to be in the UK</li>
+            <li>Phase&nbsp;1 narrows to the reporting module on its own</li>
           </ul>
         </div>
       </div>
       <div class="journey-step">
         <div class="journey-rail"><div class="journey-dot">3</div></div>
         <div class="journey-body">
-          <div class="journey-meta">Meeting 3</div>
-          <h3>Commercial discussion</h3>
+          <div class="journey-meta">Meeting 3 &middot; Commercial</div>
+          <h3>A decision is confirmed, one action is left open</h3>
           <ul>
-            <li>Commercial position discussed</li>
-            <li>Technical issue no longer dominant</li>
+            <li>Phase&nbsp;1 is approved to start in May</li>
+            <li>The security questionnaire is still outstanding on the client's side</li>
+            <li>Action: Raj to return the questionnaire before the kick-off date</li>
           </ul>
         </div>
       </div>
       <div class="journey-step is-final">
         <div class="journey-rail"><div class="journey-dot" aria-hidden="true">&#10003;</div></div>
         <div class="journey-body">
-          <div class="journey-meta">Across the set</div>
+          <div class="journey-meta">Across the three</div>
           <h3>Journey view</h3>
           <ul>
-            <li>See what changed across the relationship</li>
-            <li>Notice which concerns faded and which are still open</li>
-            <li>Arrive at the next meeting knowing where things stand</li>
+            <li>The three meetings sit on one timeline, in the order they happened</li>
+            <li>Single sign-on is visibly a deferral, not a dropped requirement</li>
+            <li>Data residency entered the conversation at meeting&nbsp;2, not at the start</li>
+            <li>One action is still open going into delivery</li>
           </ul>
         </div>
+      </div>
+    </div>
+
+    <div class="card-grid card-grid-2 fade-up fade-up-d2">
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">&#10003;</div>
+        <h3>What was confirmed</h3>
+        <p>Phase&nbsp;1 is the reporting module only, starting in May, with the financial year end as the date
+        that matters.</p>
+        <p>Single sign-on is agreed in principle and scheduled for a later phase.</p>
+        <p style="color:var(--ink-muted)">After the third meeting you record the outcome yourself &mdash;
+        <strong>achieved</strong>, <strong>not achieved</strong>, <strong>pending</strong> or
+        <strong>unknown</strong> &mdash; with a note if you want one. NoteToMail does not decide this for you.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon" aria-hidden="true">&#9888;</div>
+        <h3>What is still open</h3>
+        <p>The security questionnaire has not come back, and it is needed before kick-off.</p>
+        <p>The UK data residency wording has been raised but never confirmed in a meeting.</p>
+        <p style="color:var(--ink-muted)">These are open because nothing in the three meetings closed them &mdash;
+        which is exactly the kind of thing that goes missing when meetings are read one at a time.</p>
+      </div>
+    </div>
+
+    <div class="card fade-up fade-up-d2" style="margin-top:20px;">
+      <div class="card-icon" aria-hidden="true">&#9993;</div>
+      <h3>A follow-up draft you review before it goes</h3>
+      <p>Follow-up emails are drafted from a single meeting's analysis. This one comes from meeting&nbsp;3, and
+      you edit it before sending it from your own email client.</p>
+      <div style="background:var(--white);border:1px solid rgba(15,25,35,0.08);border-radius:10px;padding:14px 16px;margin-top:14px;font-size:14px;color:var(--ink-soft);line-height:1.75;">
+        <strong style="color:var(--ink)">Subject: Phase&nbsp;1 approval &mdash; confirmed scope and the one outstanding item</strong><br><br>
+        Hi Emma,<br><br>
+        Thank you both for your time today. To confirm where we have landed: Phase&nbsp;1 is approved to start in
+        May and covers the reporting module, with single sign-on scheduled for a later phase as agreed at our
+        technical review.<br><br>
+        One item is still outstanding &mdash; the security questionnaire. Raj, could you return that ahead of the
+        kick-off date? That is the only thing between us and a confirmed start.
       </div>
     </div>
 
